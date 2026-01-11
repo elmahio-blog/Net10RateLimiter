@@ -1,0 +1,6 @@
+@Net10RateLimiter_HostAddress = http://localhost:5178
+
+GET {{Net10RateLimiter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
